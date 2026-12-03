@@ -1,3 +1,5 @@
-// Täytä Supabase-projektin julkinen URL ja publishable key vasta SQL-migraation jälkeen.
-// Älä koskaan lisää service_role-, sb_secret- tai henkilökohtaista access token -avainta.
-window.EV_CLOUD_CONFIG = Object.freeze({url:"", publishableKey:""});
+// Supabase-projektin julkinen API-osoite ja publishable key. Käyttäjäkohtaiset tiedot suojataan RLS-käyttöoikeuksilla.
+window.EV_CLOUD_CONFIG = Object.freeze({
+  "url": "https://prekxjdnqdtyhfvehysi.supabase.co",
+  "publishableKey": "sb_publishable_2vXNg4P_fudI2lnNiqtE8A_cl6k4qVD"
+});
